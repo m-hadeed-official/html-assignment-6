@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job form</title>
+    <style>
+        label,input{
+            margin: 5px;
+
+        }
+        #aboutInput{
+            width: 400px;
+            height: 200px;
+        }
+        #numberInput{
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="nameInput">Name:</label>
+        <input id="nameInput" type="text" name="Name" placeholder="Enter your name" required>
+        <br>
+        <label for="emailInput">Email:</label>
+        <input type="email" id="emailInput" name="Email" placeholder="Enter your Email" required>
+        <br>
+        <label for="numberInput">Phone Number:</label>
+        <input type="number" name="Phone Number" id="numberInput" placeholder="Enter your Phone Number" required>
+        <br>
+        <label for="portfolioURL">Your Portfolio Website Link:</label>
+        <input type="url" name="Portfolio_URL" id="portfolioUrl" placeholder="Portfolio URL" required>
+        <br>
+        <label for="dateOfBirthInput">Your Date of Birth</label>
+        <input type="date" name="Date of Birth" id="dateOfBirthInput"required>
+
+    </fieldset>
+    <fieldset>
+        <legend>Job Details</legend>
+
+        <label for="jobPositionInput">Job Position:</label>
+        <select name="Job Position" id="jobPositionInput" required>
+            <option value="Frontend Developer">Frontend Developer</option>
+            <option value="Backend Developer">Backend Developer</option>
+            <option value="UI/UX Designer">UI/UX Designer</option>
+            <option value="QA Engineer">QA Engineer</option>
+        </select>
+        <br>
+        <label >Work Location:</label>
+        <input type="radio" name="workLocation" value="On-site">On-site
+        <input type="radio" name="workLocation" value="Remote">Remote
+        <input type="radio" name="workLocation" value="Hybrid">Hybrid
+        <br>
+        <label >Skills:</label><br>
+        <input type="checkbox" name="skills" value="HTML">HTML <br>
+        <input type="checkbox" name="skills" value="CSS">CSS    <br>
+        <input type="checkbox" name="skills" value="JavaScript">JavaScript <br>
+        <input type="checkbox" name="skills" value="React">React <br>
+        <input type="checkbox" name="skills" value="Node.js">Node.js <br>
+        
+        <label for="resumeUpload">Upload Your Resume:</label>
+        <input type="file" id="resumeUpload"required><br>
+
+        <label for="aboutInput">Write About Youself:</label><br>
+        <textarea name="About" id="aboutInput" placeholder="Enter here..."></textarea>
+       
+    </fieldset>
+
+    <fieldset>
+        <legend>Extra Information</legend>
+        <label for="searchInput">Search yout favourate tech stack:</label><br>
+        <input type="search" name="Tech-Stack-Search" id="searchInput" placeholder="Search"><br>
+
+        <label for="passwordInput">Password:</label><br>    
+        <input type="password" name="password" id="passwordInput" placeholder="Password" required><br>
+
+        <label for="confirmPasswordInput">Confirm Password:</label><br>
+        <input type="password" name="confirmPassword" id="confirmPasswordInput" placeholder="Confirm Password" required>
+    </fieldset>
+    <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
